@@ -23,6 +23,3 @@ pip install numpy scipy
 ```bash
 python decimatore_nuvola.py
 ```
-
-On Windows, double-click `Avvia Decimatore.bat` — no terminal needed.  
-Su Windows, doppio clic su `Avvia Decimatore.bat` — nessun terminale necessario.
